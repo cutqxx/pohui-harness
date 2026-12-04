@@ -1,0 +1,11 @@
+# Единственная точка выхода к моделям. Агент знает только алиас "main".
+# Сменить модель или провайдера (в т.ч. на локальную) можно здесь, не трогая код агента.
+model_list:
+  - model_name: main
+    litellm_params:
+      model: openai/gpt-4o-mini   # при необходимости замените на модель из вашей подписки
+      api_key: os.environ/OPENAI_API_KEY
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  database_url: os.environ/DATABASE_URL
